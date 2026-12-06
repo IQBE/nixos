@@ -40,6 +40,7 @@
       "cd.." = "cd ..";
       ".." = "cd ..";
       svim = "sudoedit";
+      claudemd = "nvim $HOME/.claude/CLAUDE.MD";
 
       # Overrides
       free = "free -h";
@@ -51,6 +52,8 @@
       ls = "ls --color=auto --group-directories-first";
       cd = "z";
       grep = "rg";
+      claude = "claude --effor high";
+      tree = "tree -F --dirsfirst";
     };
 
     initExtra = lib.mkMerge [
