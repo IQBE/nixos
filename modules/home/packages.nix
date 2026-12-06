@@ -24,6 +24,7 @@ in
       prismlauncher
 
       gimp
+      rawtherapee
       inkscape
       freecad
 
