@@ -26,6 +26,9 @@
   boot.kernelModules = [ "kvm-intel" ];
   boot.extraModulePackages = [ ];
 
+  # Enable fwupd for updating BIOS.
+  services.fwupd.enable = true;
+
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/a101d0f6-4c3b-408b-98cd-1d0ee08c768a";
     fsType = "btrfs";
