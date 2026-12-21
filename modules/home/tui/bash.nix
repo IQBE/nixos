@@ -52,7 +52,7 @@
       ls = "ls --color=auto --group-directories-first";
       cd = "z";
       grep = "rg";
-      claude = "claude --effor high";
+      claude = "claude --effort high";
       tree = "tree -F --dirsfirst";
     };
 
